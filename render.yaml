@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ferro-forma
+    runtime: static
+    buildCommand: test -f index.html
+    staticPublishPath: .
