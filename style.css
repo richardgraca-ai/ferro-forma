@@ -24,3 +24,23 @@ nav.catalogue-links { width: auto; min-height: auto; justify-content: start; fle
 @media (prefers-reduced-motion: reduce) {
   ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
 }
+
+/* Títulos e imagens do catálogo */
+.page-title {
+  display: table;
+  max-width: 100%;
+  padding: .18em .28em .23em;
+  border: 1px solid #b8a68f;
+  border-radius: clamp(.85rem, 2vw, 1.5rem);
+  font-size: clamp(2.65rem, 8vw, 7.7rem);
+  overflow-wrap: anywhere;
+}
+.hero .page-title { background: #15181280; border-color: var(--gold); }
+.links a[aria-current="page"] {
+  padding: .3em .65em;
+  border: 1px solid currentColor;
+  border-radius: .6rem;
+}
+.model { padding: 0; overflow: hidden; align-items: stretch; border-radius: .85rem; }
+.model img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; background: #e7decf; }
+.model-info { display: flex; flex: 1; flex-direction: column; align-items: start; padding: 1.5rem; }
