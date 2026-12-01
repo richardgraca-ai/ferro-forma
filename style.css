@@ -55,3 +55,37 @@ html { scroll-padding-top: 6rem; }
 @media (max-width: 740px) {
   html { scroll-padding-top: 9rem; }
 }
+
+/* Identidade visual e interiores */
+:root { --ink: #242824; --paper: #f9f7f2; --gold: #efc493; --muted: #505950; }
+body { font-family: system-ui, sans-serif; }
+h1,h2,h3 { letter-spacing: -.045em; }
+body > header { box-shadow: 0 6px 28px #1b211b22; }
+header, .dark, footer { background: #222a23; }
+.hero { min-height: 36rem; padding-block: clamp(4.5rem, 10vw, 8rem); }
+.home-hero { background: linear-gradient(90deg,#162017e8,#16201720),url('projeto-portao.webp') center/cover,#30382e; }
+.interiors-hero { background: linear-gradient(90deg,#162017dd,#16201726),url('interiores/in-01.webp') center/cover,#30382e; }
+.intro { background: #efece2; }
+.button { border-radius: .7rem; font-family: inherit; }
+.card, .model { border-radius: 1rem; background: #fffdf8; border: 1px solid #ded9cb; }
+.feature { display: block; text-decoration: none; }
+.feature:hover h3 { text-decoration: underline; text-underline-offset: .14em; }
+.interior-card img { aspect-ratio: 2 / 1; }
+.interior-card .model-ref { margin: 0 0 .5rem; font-size: .875rem; font-weight: 650; }
+.interior-card h3 { margin-bottom: 1rem; }
+main form { border-radius: 1rem; }
+.quote-options { padding: 0; margin: 0; min-width: 0; border: 0; }
+.quote-options legend { font-weight: 700; padding: 0 0 .55rem; }
+.social-links { display: flex; flex-wrap: wrap; gap: .5rem 1.1rem; }
+.social-links a { text-underline-offset: .2em; }
+footer small { display: block; margin-top: .5rem; }
+dialog { width: min(92vw, 32rem); padding: clamp(1.25rem,5vw,2.5rem); border: 1px solid #d2c4b2; border-radius: 1rem; color: var(--ink); background: var(--paper); }
+dialog::backdrop { background: #192219a8; }
+dialog h2 { font-size: 2.4rem; }
+dialog form { display: contents; }
+@media (max-width: 740px) {
+  header nav { gap: .4rem; padding-block: .6rem; }
+  header .links { gap: .3rem .65rem; }
+  header .links a { padding-block: .25rem; }
+  .hero { min-height: 29rem; }
+}
