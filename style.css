@@ -106,3 +106,15 @@ dialog form { display: contents; }
   border-color: var(--gold);
   color: var(--ink);
 }
+
+.gates-hero { background: linear-gradient(90deg,#162017e8,#16201733),url('projeto-portao.webp') center/cover,#30382e; }
+.service-overview { display:grid; grid-template-columns: repeat(auto-fit,minmax(min(100%, 25rem),1fr)); gap:1.5rem; }
+.service-overview .card h2 { font-size:clamp(2rem,4vw,3.5rem); }
+.service-overview .card img { aspect-ratio: 2 / 1; }
+.portfolio-link { margin:1.5rem 0 0; }
+.quote-button { border-radius:.9rem; }
+.model .quote-button { margin-top:auto; }
+@media (prefers-reduced-motion: no-preference) {
+  .quote-button { transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease, box-shadow 180ms ease; }
+}
+.service-overview .card .actions { padding: 0; }
