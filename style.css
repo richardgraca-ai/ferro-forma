@@ -118,3 +118,39 @@ dialog form { display: contents; }
   .quote-button { transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease, box-shadow 180ms ease; }
 }
 .service-overview .card .actions { padding: 0; }
+
+/* Abertura do portão na página inicial. */
+@media (prefers-reduced-motion: no-preference) {
+  .home-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+  }
+  .home-hero > .wrap { position: relative; z-index: 2; }
+  .home-hero::before, .home-hero::after {
+    content: "";
+    position: absolute;
+    inset-block: 0;
+    inline-size: 50%;
+    z-index: 1;
+    pointer-events: none;
+    background:
+      linear-gradient(180deg, #18211933, #11161199),
+      repeating-linear-gradient(0deg, #1c211e 0 3px, #646b65 3px 4px, #383e39 4px 29px);
+    animation: gate-open 1.65s cubic-bezier(.58, .04, .26, .99) .18s both;
+  }
+  .home-hero::before {
+    left: 0;
+    --gate-travel: -101%;
+    box-shadow: inset -5px 0 #171c18;
+  }
+  .home-hero::after {
+    right: 0;
+    --gate-travel: 101%;
+    box-shadow: inset 5px 0 #171c18;
+  }
+  @keyframes gate-open {
+    from { transform: translateX(0); }
+    to { transform: translateX(var(--gate-travel)); }
+  }
+}
